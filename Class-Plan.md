@@ -7,8 +7,7 @@
 * Demo PyCharm (start from scratch on PyCharm and run a program, understand where the program is saved etc., print("hello world")
 * Simple variables, and datatypes (strings and integers), Operators (=, + , 1, %)
 * input( )
-* Homework - 
-- Ask for 2 numbers, tell me if the larger number is divisible by the smaller number
+* Homework - Ask for 2 numbers, tell me if the larger number is divisible by the smaller number
 
 
 **Class #2**
@@ -16,9 +15,7 @@
 * Simple variables and datatypes, difference between strings numbers and numbers.
 * Loops and lists.
 * Conditions (if)
-* Homework -
-- Find out if a number is prime
-- Print the first letter of the President's last name
+* Homework - (a) Find out if a number is prime, (b) Print the first letter of the President's last name
 
 
 **Class #3**
