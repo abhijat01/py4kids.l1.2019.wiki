@@ -1,5 +1,5 @@
 
-Class #1 (45 mins)
+**Class #1 (45 mins)**
 * Prerequisites - have Python environment working
 * Class Schedule - What is a computer? Hardware description
 * What is a software?
@@ -11,7 +11,7 @@ Class #1 (45 mins)
 - Ask for 2 numbers, tell me if the larger number is divisible by the smaller number
 
 
-Class #2
+**Class #2**
 * Prerequisites - Do you homework!
 * Simple variables and datatypes, difference between strings numbers and numbers.
 * Loops and lists.
@@ -21,7 +21,7 @@ Class #2
 - Print the first letter of the President's last name
 
 
-Class #3
+**Class #3**
 * Prerequisites - Do you homework!
 * Functions and parameters - basic
 * What are libraries? Importing Libraries
@@ -30,10 +30,9 @@ Class #3
 * Homework - Plot x^2, Sin(x), Cos(x)
 
 
-Potential projects:
-Web Server
-PyGame
-Chat application
+**Potential projects:**
+* Web Server (Chat application)
+* PyGame
 
 
 
