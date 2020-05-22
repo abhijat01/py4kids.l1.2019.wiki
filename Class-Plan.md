@@ -1,10 +1,10 @@
 
 Class #1 (45 mins)
-* [[Prerequisites - have Python environment working]]
+* Prerequisites - have Python environment working
 * Class Schedule - What is a computer? Hardware description
 * What is a software?
 * What is an operating system? How do programs run?
-* Demo PyCharm (start from scratch on PyCharm and run a program, understand where the program is saved etc., "hello world")
+* Demo PyCharm (start from scratch on PyCharm and run a program, understand where the program is saved etc., print("hello world")
 * Simple variables, and datatypes (strings and integers), Operators (=, + , 1, %)
 * input()
 * Homework - 
@@ -18,8 +18,12 @@ Class #2
 * Conditions (if)
 * Homework -
 - Find out if a number is prime
-- 
-
+- Print the first letter of the President's last name
 
 Class #3
-
+* Prerequisites - Do you homework!
+* Functions and parameters - basic
+* What are libraries? Importing Libraries
+* Matplotlib Library
+* What is the value of x^2? Plot x^2.
+* Homework -
