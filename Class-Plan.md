@@ -30,6 +30,11 @@ Class #3
 * Homework - Plot x^2, Sin(x), Cos(x)
 
 
-https://pygame-zero.readthedocs.io/en/stable/
+Potential projects:
+Web Server
+PyGame
+Chat application
+
+
 
 
