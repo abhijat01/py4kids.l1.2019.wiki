@@ -9,3 +9,5 @@ Beginner Exercises - Practice Python
 https://www.practicepython.org/
 
 https://pygame-zero.readthedocs.io/en/stable/
+
+https://pythonspot.com/selenium/
