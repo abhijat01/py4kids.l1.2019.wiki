@@ -6,7 +6,7 @@
 * What is an operating system? How do programs run?
 * Demo PyCharm (start from scratch on PyCharm and run a program, understand where the program is saved etc., print("hello world")
 * Simple variables, and datatypes (strings and integers), Operators (=, + , 1, %)
-* input()
+* input( )
 * Homework - 
 - Ask for 2 numbers, tell me if the larger number is divisible by the smaller number
 
