@@ -9,7 +9,7 @@ Class #1 (45 mins)
 * input()
 * Homework - 
 - Ask for 2 numbers, tell me if the larger number is divisible by the smaller number
-- 
+
 
 Class #2
 * Prerequisites - Do you homework!
@@ -20,10 +20,16 @@ Class #2
 - Find out if a number is prime
 - Print the first letter of the President's last name
 
+
 Class #3
 * Prerequisites - Do you homework!
 * Functions and parameters - basic
 * What are libraries? Importing Libraries
 * Matplotlib Library
 * What is the value of x^2? Plot x^2.
-* Homework -
+* Homework - Plot x^2, Sin(x), Cos(x)
+
+
+https://pygame-zero.readthedocs.io/en/stable/
+
+
