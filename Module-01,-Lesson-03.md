@@ -35,3 +35,5 @@ turtle.Screen().mainloop()
 * Add two more functions - start_drawing() and stop_drawing(), bind them to two keys (say, "u" and "d"). When you press "u", turtle should stop drawing when you move it. When you press "d", turtle should start drawing when you move it. Hint: Use  `turtle.penup()` and `turtle.pendown()` 
 * Did you notice the difference between `onkeypress()` and `onkey()`? If you could not figure it out, experiment and see what happens when you use one or the other. 
 * What cool things can you think of making your turtle do when you press certain keys?  
+
+You should use the [[references|References]] page for find out more about what turtle can do. 
