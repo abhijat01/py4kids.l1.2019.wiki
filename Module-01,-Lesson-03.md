@@ -34,7 +34,7 @@ turtle.Screen().mainloop()
 * Change "right" and "backward" function to make the turtle turn right and go backward respectively? 
 
 ## Homework
-* Add two more functions - start_drawing() and stop_drawing(), bind them to two keys (say, "u" and "d"). When you press "u", turtle should stop drawing when you move it. When you press "d", turtle should draw when you move it. Hint: Use  `turtle.penup()` and `turtle.pendown()` 
+* Add two more functions - `start_drawing()` and `stop_drawing()`, bind them to two keys (say, "u" and "d"). When you press "u", turtle should stop drawing when you move it. When you press "d", turtle should draw when you move it. Hint: Use  `turtle.penup()` and `turtle.pendown()` 
 * Did you notice the difference between `onkeypress()` and `onkey()`? If you could not figure it out, experiment and see what happens when you use one or the other. 
 * Change `left()` and `write()` functions so that your turtle can turn at other angles. Or you can write different functions and bind different keys. 
 * Do you really need both `left()` and `right()`?   
