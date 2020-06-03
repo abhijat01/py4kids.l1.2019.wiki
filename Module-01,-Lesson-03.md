@@ -38,6 +38,6 @@ turtle.Screen().mainloop()
 * Did you notice the difference between `onkeypress()` and `onkey()`? If you could not figure it out, experiment and see what happens when you use one or the other. 
 * Change `left()` and `write()` functions so that your turtle can turn at other angles. Or you can write different functions and bind different keys. 
 * Do you really need both `left()` and `right()`?   
-* What cool things can you think of making your turtle do when you press certain keys? Write code to make your turtle do two of those things. 
+* What cool things can you think of making your turtle do when you press certain keys? Write code to make your turtle do two of those things. May be you can make it change pen color. Or even the size of the pen (it's thickness). 
 
 You should use the [[references|References]] page for find out more about what turtle can do. 
