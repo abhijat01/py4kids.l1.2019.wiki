@@ -30,7 +30,7 @@ turtle.goto(0,0)
 turtle.listen()
 turtle.Screen().mainloop()
 ```
-### Things to do 
+### Things to do in class
 * Change "right" and "backward" function to make the turtle turn right and go backward respectively? 
 
 ## Homework
