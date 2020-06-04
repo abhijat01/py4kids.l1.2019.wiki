@@ -1,5 +1,5 @@
 ## Libraries and code reuse 
-Use turtle as an example
+Use turtle as an example. How is operating system an example of code reuse? Talk about abstractions. 
 
 ## Using keyboard to move your turtle
 You have already seen the turtle. We will now learn to make the turtle obey the commands you give it from the keyboard. Copy the following code over to your editor and run it. Watch the output window carefully. What do you see? 
