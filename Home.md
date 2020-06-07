@@ -6,5 +6,6 @@ We are just starting. Parent's should follow [common and basic setup instruction
 * [[Lesson 1: Hello World!|Module 01, Lesson 01]]
 * [[Lesson 2: Variables and lists|Module 01, Lesson 02]]
 * [[Lesson 3: Moving Turtles|Module 01, Lesson 03]]
+* [[Lesson 4: Plotting with Turtle|Module 01, Lesson 04]]
 
 
