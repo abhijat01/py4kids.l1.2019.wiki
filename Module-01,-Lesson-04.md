@@ -74,3 +74,11 @@ if __name__ == '__main__':
 ```
 ## Turtle can plot 
 [Download the turtle function for plotting ](https://raw.githubusercontent.com/abhijat01/py4kids.l1.2019/master/module-01/lesson04/function_graph.py)
+
+Things to do: 
+* Add a color option 
+* Add a bias term to line 
+* Use `x^2`  and `x^3` 
+* Try `sin(x)` 
+* How about `math.exp(x)`?
+
