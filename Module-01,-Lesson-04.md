@@ -10,7 +10,7 @@ What does it do? What if we were to print numbers till 10? Till 100? Till 1000? 
 for i in range(4) :
     print(i) 
 ```
-Also try the following in the output window (mu) and try to read what it says. This is pretty easy way to get help on different functions in python. 
+Also try the following in the output window (mu) and try to read what it says. This is one easy way to get help on different functions in python. 
 
 `>>>help(range)`
 
@@ -20,3 +20,29 @@ for i in range(-100,100, 25) :
     print(i) 
 ```
 We will use this later today. 
+
+# What is a function in math? 
+It takes in one or more input and returns exactly one output. Given a set of inputs, the output is always exactly the same. Python functions are somewhat similar but not exactly the same. Let us look at a  few functions in python 
+
+```python
+def x_square(x):
+    return x*x 
+
+for x in range(-10,10, 5) :
+    y = x_square(x) 
+    print("x={} , y={}".format(x,y))
+```
+What about 
+```python
+import math 
+def x_cube(x):
+    return math.pow(x, 3)   
+
+for x in range(-10,10, 5) :
+    y = x_cube(x) 
+    print("x={} , y={}".format(x,y))
+```
+I sneaked in a new import - `math`. Do you know what does it do? Try `>>>help(math.pow)` . What other functions do you know about? Do you know what does it mean to plot a function in X-Y plane? 
+
+# Teaching turtle to do math 
+First, a helper function. Download [code for drawing XY coordinates](https://raw.githubusercontent.com/abhijat01/py4kids.l1.2019/master/module-01/lesson04/GraphDrawingFunc.py)
