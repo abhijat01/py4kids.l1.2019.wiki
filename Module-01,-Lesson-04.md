@@ -44,5 +44,5 @@ for x in range(-10,10, 5) :
 ```
 I sneaked in a new import - `math`. Do you know what does it do? Try `>>>help(math.pow)` . What other functions do you know about? Do you know what does it mean to plot a function in X-Y plane? 
 
-# Teaching turtle to do math 
-First, a helper function. Download [code for drawing XY coordinates](https://raw.githubusercontent.com/abhijat01/py4kids.l1.2019/master/module-01/lesson04/GraphDrawingFunc.py)
+# Teaching your turtle math 
+First, a helper function. Download [code for drawing XY coordinates](https://raw.githubusercontent.com/abhijat01/py4kids.l1.2019/master/module-01/lesson04/XY.py) 
