@@ -76,5 +76,5 @@ Homework  (can be done in class):
 * Use `x^2`  and `x^3` 
 * Try `sin(x)` 
 * How about `math.exp(x)`?
-* How can you make Turtle spend most of it's time on the screen? 
+* You must have noticed that there are times when your Turtle disappears. Do you know why it disappears? How can you make Turtle spend most of it's time on the screen? You may be asked to discuss this in the next class. 
 
