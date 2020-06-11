@@ -49,7 +49,7 @@ I sneaked in a new import - `math`. Do you know what does it do? Try `>>>help(ma
 * Let us look at `append()` and `enumerate()`
 ## Printing a function 
 ```python 
-import graph.XY as xy
+import XY as xy
 import turtle as t
 
 def line(x):
