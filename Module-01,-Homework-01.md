@@ -1,0 +1,57 @@
+# Finding factors
+You will complete writing a function that finds all factors of whole numbers larger than 2. This could be a way to figure out if a number is prime but we will look into that a little later if we decide to play with secret messages. 
+
+Copy the following python code into a file named `factors.py` then run it. 
+
+```python
+def find_factors(num):
+    factors = []
+    # TODO - finish this code - find all factors of "num" and append those to the
+    # factors list 
+    return factors
+
+
+def check(number, expected_factors):
+    computed_factors = find_factors(number)
+    computed_factors = set(computed_factors)
+    error = False
+    for e in expected_factors:
+        if not (e in computed_factors):
+            print("you missed \"{}\"".format(e))
+            error = True
+    assert (not error), "Your find_factors does not seem to be working. You missed " \
+                        "one or more factors of {}".format(number)
+    error = expected_factors != computed_factors
+    assert (not error), "Your find_factors does not seem to be working. " \
+                        "Seems like you missed a few factors of {}".format(number)
+    if not computed_factors:
+        print("Good job! {} is prime  and your program figured it out since it could not find any factors".format(number))
+    else:
+        print("Good job! You found all factors of {}".format(number))
+
+
+if __name__ == '__main__':
+    check(40, set([2, 4, 5, 8, 10, 20]))
+    check(79, set([]))
+```
+When you run it without making any changes, output should look somewhat similar to this 
+```
+C:\Anaconda3\envs\py4kids.l1\python.exe C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py
+you missed "2"
+you missed "4"
+you missed "5"
+you missed "8"
+you missed "10"
+you missed "20"
+Traceback (most recent call last):
+  File "C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py", line 30, in <module>
+    check(40, set([2, 4, 5, 8, 10, 20]))
+  File "C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py", line 18, in check
+    assert (not error), "Your find_factors does not seem to be working. You missed " \
+AssertionError: Your find_factors does not seem to be working. You missed one or more factors of 40
+```
+You need to finish `find_factors(num)` function. This function takes one input, `num` and returns a list containing all the factors of `num`. If your code works correctly, you should see the following output when you run it. 
+```
+Good job! You found all factors of 40
+Good job! 79 is prime  and your program figured it out since it could not find any factors
+``` 
