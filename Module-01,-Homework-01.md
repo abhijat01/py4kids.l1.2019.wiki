@@ -1,4 +1,4 @@
-# Finding factors
+# Coding homework - Finding factors
 You will complete writing a function that finds all factors of whole numbers larger than 2. This could be a way to figure out if a number is prime but we will look into that a little later if we decide to play with secret messages. 
 
 Copy the following python code into a file named `factors.py` then run it. 
