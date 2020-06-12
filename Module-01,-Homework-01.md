@@ -38,7 +38,6 @@ if __name__ == '__main__':
 ```
 When you run it without making any changes, output should look somewhat similar to this 
 ```
-C:\Anaconda3\envs\py4kids.l1\python.exe C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py
 you missed "2"
 you missed "4"
 you missed "5"
@@ -46,11 +45,11 @@ you missed "8"
 you missed "10"
 you missed "20"
 Traceback (most recent call last):
-  File "C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py", line 30, in <module>
+  File "C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py", line 31, in <module>
     check(40, set([2, 4, 5, 8, 10, 20]))
-  File "C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py", line 18, in check
-    assert (not error), "Your find_factors does not seem to be working. You missed " \
-AssertionError: Your find_factors does not seem to be working. You missed one or more factors of 40
+  File "C:/Users/vatsyaya/mu_code/py4kids.l1/turtles/prime.py", line 19, in check
+    assert (found_error is False), (
+AssertionError: Your find_factors does not seem to be working. You missed  one or more factors of 40
 ```
 You need to finish `find_factors(num)` function. This function takes one input, `num` and returns a list containing all the factors of `num`. If your code works correctly, you should see the following output when you run it. 
 ```
