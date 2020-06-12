@@ -60,3 +60,26 @@ Good job! 79 is prime  and your program figured it out since it could not find a
 * Create a list of all possible factors - remember `range()`?
 * From a list of all possible factor, check which ones actually are factors. Add these to the factors list. 
 * To check if A is a factor of B, you can use the `%` operator. 
+
+# Reading and exercises 
+You should read the following sections of the [quick overview](http://opensask.ca/Python/Overview/QuickOverview.html)
+* 1.1 
+* 1.3 
+* 1.4 
+* 1.5 - including the "Check your understanding portions"
+* 1.6 
+* 1.7
+* 1.8 
+* 1.9 
+* 1.10 
+* 1.12 
+* 1.13
+* 1.14 
+* 1.15 
+
+Note that I have skipped sections 1.2 and 1.11.  
+
+* Make sure you finish "check your understanding" quiz. 
+* These sections contain small coding exercises that you can complete on the website. Makes sure you complete all the exercises.  
+
+There will be an online quiz sometime soon and you will be asked questions from these exercises! 
