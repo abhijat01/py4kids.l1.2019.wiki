@@ -58,4 +58,5 @@ Good job! 79 is prime  and your program figured it out since it could not find a
 ``` 
 ## Hints 
 * Create a list of all possible factors - remember `range()`?
+* From a list of all possible factor, check which ones actually are factors. Add these to the factors list. 
 * To check if A is a factor of B, you can use the `%` operator. 
