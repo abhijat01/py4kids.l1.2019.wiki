@@ -24,7 +24,7 @@ def check(number, expected_factors):
     error = expected_factors != computed_factors
     assert (not error), "Your find_factors does not seem to be working. " \
                         "Seems like you missed a few factors of {}".format(number)
-    if not computed_factors:
+    if not expected_factors:
         print("Good job! {} is prime  and your program figured it out since it could not find any factors".format(number))
     else:
         print("Good job! You found all factors of {}".format(number))
