@@ -56,3 +56,6 @@ You need to finish `find_factors(num)` function. This function takes one input, 
 Good job! You found all factors of 40
 Good job! 79 is prime  and your program figured it out since it could not find any factors
 ``` 
+## Hints 
+* Create a list of all possible factors - remember `range()`?
+* To check if A is a factor of B, you can use the `%` operator. 
