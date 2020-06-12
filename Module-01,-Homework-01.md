@@ -6,26 +6,27 @@ Copy the following python code into a file named `factors.py` then run it.
 ```python
 def find_factors(num):
     factors = []
-    # TODO - finish this code - find all factors of "num" and append to the
-    # factors list 
+    # TODO - finish this code - find all factors of "num" and append  to the
+    # factors list
     return factors
 
 
 def check(number, expected_factors):
     computed_factors = find_factors(number)
     computed_factors = set(computed_factors)
-    error = False
+    found_error = False
     for e in expected_factors:
         if not (e in computed_factors):
             print("you missed \"{}\"".format(e))
-            error = True
-    assert (not error), "Your find_factors does not seem to be working. You missed " \
-                        "one or more factors of {}".format(number)
-    error = expected_factors != computed_factors
-    assert (not error), "Your find_factors does not seem to be working. " \
+            found_error = True
+    assert (found_error is False), (
+        "Your find_factors does not seem to be working. You missed  one or more factors of {}".format(number))
+    found_error = expected_factors != computed_factors
+    assert (found_error is False), "Your find_factors does not seem to be working. " \
                         "Seems like you missed a few factors of {}".format(number)
     if not expected_factors:
-        print("Good job! {} is prime  and your program figured it out since it could not find any factors".format(number))
+        print(
+            "Good job! {} is prime  and your program figured it out since it could not find any factors".format(number))
     else:
         print("Good job! You found all factors of {}".format(number))
 
@@ -33,6 +34,7 @@ def check(number, expected_factors):
 if __name__ == '__main__':
     check(40, set([2, 4, 5, 8, 10, 20]))
     check(79, set([]))
+
 ```
 When you run it without making any changes, output should look somewhat similar to this 
 ```
