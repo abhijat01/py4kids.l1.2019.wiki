@@ -6,7 +6,7 @@ Copy the following python code into a file named `factors.py` then run it.
 ```python
 def find_factors(num):
     factors = []
-    # TODO - finish this code - find all factors of "num" and append those to the
+    # TODO - finish this code - find all factors of "num" and append to the
     # factors list 
     return factors
 
