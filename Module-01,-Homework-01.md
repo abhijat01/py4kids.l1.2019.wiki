@@ -61,6 +61,17 @@ Good job! 79 is prime  and your program figured it out since it could not find a
 * From a list of all possible factor, check which ones actually are factors. Add these to the factors list. 
 * To check if A is a factor of B, you can use the `%` operator. 
 
+### More hints 
+The following portion describes what you need to do in python. This description, however, is not in python. You will need to convert this description into corresponding python code. 
+```
+find_factors(num):
+factors := empty list 
+  for i from 1 to num-1
+     if i is a factor of num 
+        add i to list of factors 
+  return factors 
+```
+Once your code starts working, you can discuss with others about how to make it a little faster. We will discuss it in our class after every finishes this homework. 
 # Reading and exercises 
 You should read the following sections of the [quick overview](http://opensask.ca/Python/Overview/QuickOverview.html)
 * 1.1 
