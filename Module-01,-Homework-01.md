@@ -65,7 +65,7 @@ Good job! 79 is prime  and your program figured it out since it could not find a
 The following portion describes what you need to do in python. This description, however, is not in python. You will need to convert this description into corresponding python code. 
 ```
 find_factors(num):
-factors := empty list 
+  factors := empty list 
   for i from 1 to num-1
      if i is a factor of num 
         add i to list of factors 
