@@ -82,4 +82,4 @@ Note that I have skipped sections 1.2 and 1.11.
 * Make sure you finish "check your understanding" quiz. 
 * These sections contain small coding exercises that you can complete on the website. Makes sure you complete all the exercises.  
 
-There will be an online quiz sometime soon and you will be asked questions from these exercises! 
+There will be an online quiz sometime soon and you will be asked questions from this reading. 
