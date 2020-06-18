@@ -92,8 +92,16 @@ Note that I have skipped sections 1.2 and 1.11.
 
 * Make sure you finish "check your understanding" quiz. 
 * These sections contain small coding exercises that you can complete on the website. Makes sure you complete all the exercises.  
-* You are also supposed to use  [Reeborg](http://reeborg.ca/reeborg.html?lang=en&mode=python)
 
 There will be an online quiz sometime soon and you will be asked questions from this reading. 
+
+## Reeborg
+You job is to make [Reeborg](http://reeborg.ca/reeborg.html?lang=en&mode=python) reach the top right corner of the square. You need to write the following two functions and use them in your code.  
+* Create a function `turn_right()` which should make Reeborg turn right. Remember that for turning right, Reeborg needs to make 3 left turns.
+* Create a function `move_n(n)` which  should make the Reeborg move `n` spaces forward in the direction it is facing.  
+
+You should not simply list a set of move() and left() commands manually to make the Reeborg reach top right corner starting from bottom left.  
+ 
+
 
 
