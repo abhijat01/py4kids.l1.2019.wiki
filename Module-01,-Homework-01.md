@@ -96,7 +96,7 @@ Note that I have skipped sections 1.2 and 1.11.
 There will be an online quiz sometime soon and you will be asked questions from this reading. 
 
 ## Reeborg
-You job is to make [Reeborg](http://reeborg.ca/reeborg.html?lang=en&mode=python) reach the top right corner of the square. You need to write the following two functions and use them in your code.  
+You job is to make [Reeborg](http://opensask.ca/reeborg/?lang=en&mode=python&menu=worlds/menus/sk_menu.json&name=Step%200) reach the top right corner of the square. You need to write the following two functions and use them in your code.  
 * Create a function `turn_right()` which should make Reeborg turn right. Remember that for turning right, Reeborg needs to make 3 left turns.
 * Create a function `move_n(n)` which  should make the Reeborg move `n` spaces forward in the direction it is facing.  
 
