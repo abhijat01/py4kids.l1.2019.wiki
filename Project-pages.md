@@ -1,4 +1,5 @@
-# Installing packages in MU
+# Installing packages
+## MU 
 We will use the following code to install [pip](https://pip.pypa.io/en/stable/) and [flask[(https://flask.palletsprojects.com/en/1.1.x/). We will talk about these two packages in class. You should use these installation options carefully when running from MU. 
 
 ```python 
@@ -24,3 +25,5 @@ def install(package):
 download_pip()
 install("flask")
 ```
+## Pycharm 
+We will go through package installation for pycharm in the class. 
